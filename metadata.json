@@ -1,0 +1,6 @@
+
+{
+  "name": "Mon Atelier Coloriage Magique",
+  "description": "Une application ludique pour les enfants permettant de générer des pages de coloriage uniques en noir et blanc grâce au crayon magique.",
+  "requestFramePermissions": []
+}
